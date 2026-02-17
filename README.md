@@ -1,74 +1,43 @@
-👋 About me
-Physics graduate with strong interest in computational modeling and physically-based simulation.
-My background combines experimental physics, numerical methods and scientific programming.
+# Esther Menéndez
 
-I am particularly interested in:
+BSc Physics (2026) — Computational Physics & Numerical Simulation  
 
-Physically-based simulation
+I am a physics student focused on numerical modeling and simulation of physical systems.  
+My main interests lie in:
 
-Numerical integration methods
+- Finite difference methods for PDEs
+- Monte Carlo methods in statistical physics
+- Dynamical systems and numerical integration
+- Physical-based modeling and deformable systems
 
-Computational modeling
+Throughout my degree, I have developed computational projects involving:
 
-Visual Computing
+- 2D Poisson equation (finite differences)
+- Heat equation discretization
+- 2D Ising model (Metropolis Monte Carlo)
+- N-body gravitational simulations
+- Mass-spring systems for soft-body and cloth dynamics
+- Theoretical particle collision simulations (BSM physics)
 
-Simulation for graphics and animation
+I am particularly interested in the mathematical structure behind physical simulation and in translating physical laws into stable and efficient numerical algorithms.
 
-🎓 Academic Background
+Currently preparing to pursue graduate studies in Computational Modeling and Simulation.
 
-BSc in Physics
+## Technical Skills
 
-Final Year Projects:
+Programming:
+- Python
+- C++
+- MATLAB
 
-1. Experimental Project – Ultrasonic Distance Measurement System
+Numerical Methods:
+- Finite Differences
+- Runge-Kutta methods
+- Monte Carlo (Metropolis)
+- Iterative solvers for PDEs
 
-Assembly and implementation of a circuit using piezoelectric transducers
+Tools:
+- NumPy
+- Matplotlib
+- MG5_aMC@NLO
 
-Arduino-based signal emission and acquisition
-
-Measurement and analysis of ultrasonic wave propagation
-
-Final grade: 9/10
-
-2. Computational Project – Electron Collision Simulation
-
-Simulation of electron collision processes using MadGraph5_aMC@NLO
-
-Calculation of cross sections
-
-Python-based data extraction and numerical post-processing
-
-Interpolation of discrete data to obtain continuous branching ratio spectra
-
-Scientific visualization and analysis
-
-Final grade: 9/10
-
-💻 Technical Skills
-Programming
-
-Python (NumPy, SciPy, Matplotlib – scientific computing & simulation)
-
-MATLAB (numerical methods)
-
-C++ (computational physics coursework)
-
-Embedded Systems / Arduino (project-based)
-
-VBA (automation & scripting)
-
-Areas of Interest
-
-Mass-spring systems
-
-Soft-body simulation
-
-N-body simulations
-
-Numerical ODE solvers (e.g. RK4)
-
-Scientific data visualization
-
-🚀 Current Focus
-
-Developing physically-based simulation systems and strengthening my background in numerical methods and visual computing with the goal of pursuing advanced studies in simulation research.
